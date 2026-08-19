@@ -1,0 +1,6 @@
+fastapi==0.128.2
+uvicorn==0.48.0
+pydantic==2.12.5
+argon2-cffi==25.1.0
+cryptography==46.0.3
+email-validator==2.3.0
